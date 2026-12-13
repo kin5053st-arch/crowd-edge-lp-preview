@@ -2597,6 +2597,88 @@ html.ce-still .ce-lp:not(#ce) .ce-mk{background-size:100% 100%!important}
   .ce-lp:not(#ce) .ce-rail{left:calc(50% - (var(--col) / 2) - 190px)}
   .ce-lp:not(#ce) .ce-chap-q{font-size:35px}
 }
+
+
+.ce-lp:not(#ce) .ce-rs{position:relative;margin:2.6em 0}
+.ce-lp:not(#ce) .ce-rs ul,.ce-lp:not(#ce) .ce-rs ol{list-style:none;margin:0;padding:0}
+.ce-lp:not(#ce) .ce-rs li{margin:0;padding:0}
+.ce-lp:not(#ce) .ce-rs-pic{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#1A2152}
+.ce-lp:not(#ce) .ce-rs-pic img{position:absolute;left:calc(var(--x) * -100%);top:calc(var(--y) * -100%);width:400%;height:500%;max-width:none}
+
+.ce-lp:not(#ce) .ce-rs-a{padding:26px 0 18px;border-block:1px solid rgba(233,194,122,.45);background:linear-gradient(180deg,rgba(255,226,160,.07),rgba(255,226,160,.02));margin-inline:calc(var(--pad) * -1)}
+.ce-lp:not(#ce) .ce-rs-t{text-align:center;font-family:var(--head);font-weight:var(--hw);font-size:var(--fs-lead);line-height:1.5;color:var(--tx-strong);padding-inline:var(--pad)}
+.ce-lp:not(#ce) .ce-rs-nums{display:grid;grid-template-columns:.9fr 1.15fr 1.15fr;margin:16px 0 20px!important;padding:0 10px!important}
+.ce-lp:not(#ce) .ce-rs-nums li{text-align:center;padding:0 2px!important}
+.ce-lp:not(#ce) .ce-rs-nums li+li{border-left:1px solid rgba(233,194,122,.35)}
+.ce-lp:not(#ce) .ce-rs-nums span{display:block;font-size:13px;line-height:1.5;color:var(--tx-2);letter-spacing:0}
+.ce-lp:not(#ce) .ce-rs-nums b{display:block;font-family:var(--head);font-size:34px;line-height:1.25;color:#F6DB98;white-space:nowrap}
+.ce-lp:not(#ce) .ce-rs-nums small{font-size:15px;letter-spacing:0}
+.ce-lp:not(#ce) .ce-rs-belt{overflow:hidden}
+.ce-lp:not(#ce) .ce-rs-belt-in{display:flex;width:max-content;animation:ceRsBelt 60s linear infinite}
+.ce-lp:not(#ce) .ce-rs-belt .ce-rs-pic{flex:none;width:190px;margin-right:12px;border-radius:6px;box-shadow:0 0 0 1px rgba(233,194,122,.45)}
+@keyframes ceRsBelt{to{transform:translateX(-50%)}}
+.ce-lp:not(#ce) .ce-rs-note{margin-top:14px!important;padding-inline:var(--pad);font-size:14px;line-height:1.65;text-align:center;color:var(--tx-3)}
+
+.ce-lp:not(#ce) .ce-rs-c{margin-top:3.6em}
+.ce-lp:not(#ce) .ce-rs-big{margin:22px 0 18px!important;text-align:center;font-family:var(--head);font-weight:var(--hw);font-size:var(--fs-lead);line-height:1.5;color:var(--tx-strong)}
+.ce-lp:not(#ce) .ce-rs-big b{font-size:1.9em;line-height:1;margin-inline:.06em}
+.ce-lp:not(#ce) .ce-rs-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ce-lp:not(#ce) .ce-rs-card{overflow:hidden;border-radius:var(--r-l);background:#FFFDF7;border:1px solid rgba(201,154,63,.5);box-shadow:0 6px 16px rgba(26,33,82,.08)}
+.ce-lp:not(#ce) .ce-rs-top{grid-column:1/-1;border-color:#C99A3F;box-shadow:0 0 0 1px rgba(201,154,63,.4),0 12px 26px rgba(26,33,82,.14)}
+.ce-lp:not(#ce) .ce-rs-b{padding:9px 10px 11px}
+.ce-lp:not(#ce) .ce-rs-n{font-size:15px;font-weight:700;line-height:1.45;color:var(--tx);letter-spacing:0}
+.ce-lp:not(#ce) .ce-rs-m{margin-top:2px!important;font-size:14px;line-height:1.3;color:#7A4E0E;font-weight:700;white-space:nowrap}
+.ce-lp:not(#ce) .ce-rs-m b{font-family:var(--serif);font-size:20px;letter-spacing:-.01em}
+.ce-lp:not(#ce) .ce-rs-s{font-size:14px;line-height:1.4;color:var(--tx-3)}
+.ce-lp:not(#ce) .ce-rs-top .ce-rs-b{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 14px;padding:13px 16px 14px}
+.ce-lp:not(#ce) .ce-rs-top .ce-rs-n{flex:1 0 100%;font-size:18px}
+.ce-lp:not(#ce) .ce-rs-top .ce-rs-m b{font-size:32px}
+.ce-lp:not(#ce) .ce-rs-top .ce-rs-s{font-size:17px}
+.ce-lp:not(#ce) .ce-rs-live,.ce-lp:not(#ce) .ce-rs-site{display:inline-block;padding:0 7px;border-radius:99px;font-size:12px;font-weight:700;line-height:1.7;white-space:nowrap;vertical-align:1px}
+.ce-lp:not(#ce) .ce-rs-live{background:#0B7040;color:#fff}
+.ce-lp:not(#ce) .ce-rs-site{background:#E9E2D2;color:#4B4360}
+.ce-lp:not(#ce) .ce-rs-two{display:grid;gap:12px;margin-top:22px}
+.ce-lp:not(#ce) .ce-rs-series{padding:16px 16px 18px;border-radius:var(--r-l);background:linear-gradient(180deg,#1C2459,#121845);color:#E9EEF8}
+.ce-lp:not(#ce) .ce-rs-series-t{font-family:var(--head);font-weight:var(--hw);font-size:17px;line-height:1.5;color:#F6DB98}
+.ce-lp:not(#ce) .ce-rs-series li{display:grid;grid-template-columns:1fr auto;gap:2px 8px;margin-top:10px;font-size:15px;line-height:1.5}
+.ce-lp:not(#ce) .ce-rs-series small{font-size:13px}
+.ce-lp:not(#ce) .ce-rs-bar{grid-column:1/-1;grid-row:2;height:9px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}
+.ce-lp:not(#ce) .ce-rs-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#C99A3F,#FFE7A6)}
+.ce-lp:not(#ce) .ce-rs-v{font-weight:700;color:#fff}
+.ce-lp:not(#ce) .ce-rs-all{margin-top:18px;border-radius:var(--r-l);background:#FFFDF7;border:1px solid rgba(201,154,63,.6)}
+.ce-lp:not(#ce) .ce-rs-all summary{position:relative;cursor:pointer;list-style:none;padding:15px 48px 15px 18px;font-size:18px;line-height:1.5;color:#6E450C}
+.ce-lp:not(#ce) .ce-rs-all summary::-webkit-details-marker{display:none}
+.ce-lp:not(#ce) .ce-rs-all summary span{display:block;font-family:var(--head);font-weight:var(--hw)}
+.ce-lp:not(#ce) .ce-rs-all summary small{font-size:14px;color:var(--tx-3)}
+.ce-lp:not(#ce) .ce-rs-all summary::after{content:"";position:absolute;right:22px;top:50%;width:10px;height:10px;margin-top:-8px;border-right:2px solid #B98530;border-bottom:2px solid #B98530;transform:rotate(45deg)}
+.ce-lp:not(#ce) .ce-rs-all[open] summary::after{margin-top:-2px;transform:rotate(225deg)}
+.ce-lp:not(#ce) .ce-rs-all-in{padding:0 16px 18px}
+.ce-lp:not(#ce) .ce-rs-g-t{margin-top:16px!important;font-family:var(--head);font-weight:var(--hw);font-size:17px;color:#6E450C}
+.ce-lp:not(#ce) .ce-rs-g li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;padding:7px 0!important;border-bottom:1px solid rgba(201,154,63,.28);font-size:15px;line-height:1.55;color:var(--tx)}
+.ce-lp:not(#ce) .ce-rs-g li>span:last-child{margin-left:auto;white-space:nowrap}
+.ce-lp:not(#ce) .ce-rs-media{margin-top:26px;text-align:center}
+.ce-lp:not(#ce) .ce-rs-media-t{font-family:var(--head);font-weight:var(--hw);font-size:20px;color:var(--tx-strong)}
+.ce-lp:not(#ce) .ce-rs-media ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px!important}
+.ce-lp:not(#ce) .ce-rs-media li{padding:5px 14px!important;border-radius:99px;background:#fff;border:1px solid rgba(201,154,63,.5);font-size:15px;line-height:1.6}
+@media (min-width:768px){
+  .ce-lp:not(#ce) .ce-rs-a{margin-inline:0;border:1px solid rgba(233,194,122,.45);border-radius:10px;overflow:hidden;padding-block:32px 22px}
+  .ce-lp:not(#ce) .ce-rs-nums b{font-size:46px}.ce-lp:not(#ce) .ce-rs-nums small{font-size:20px}.ce-lp:not(#ce) .ce-rs-nums span{font-size:16px}
+  .ce-lp:not(#ce) .ce-rs-belt .ce-rs-pic{width:240px}
+  .ce-lp:not(#ce) .ce-rs-cards{grid-template-columns:repeat(3,1fr);gap:14px}
+  .ce-lp:not(#ce) .ce-rs-top{display:grid;grid-template-columns:1.35fr 1fr;align-items:center}
+  .ce-lp:not(#ce) .ce-rs-top .ce-rs-b{padding:18px 24px}
+  .ce-lp:not(#ce) .ce-rs-top .ce-rs-n{font-size:21px}
+  .ce-lp:not(#ce) .ce-rs-two{grid-template-columns:1fr 1fr}
+  .ce-lp:not(#ce) .ce-rs-g li{font-size:16px}
+}
+@media (min-width:1024px){
+  .ce-lp:not(#ce) .ce-rs-c{margin-inline:calc((var(--col) - 960px) / 2)}
+  .ce-lp:not(#ce) .ce-rs-cards{gap:18px}
+  .ce-lp:not(#ce) .ce-rs-n{font-size:17px}
+  .ce-lp:not(#ce) .ce-rs-m b{font-size:24px}
+  .ce-lp:not(#ce) .ce-rs-top .ce-rs-m b{font-size:42px}
+}
+@media (prefers-reduced-motion:reduce){.ce-lp:not(#ce) .ce-rs-belt-in{animation:none}}
 </style>
 </head>
 <body>
@@ -2714,6 +2796,13 @@ html.ce-still .ce-lp:not(#ce) .ce-mk{background-size:100% 100%!important}
 <p class="ce-g1 ce-rv">それが<wbr>今も、<wbr>ある<wbr>販売<wbr>サイトに<wbr>残っています。</p>
 <p class="ce-g2 ce-rv">誰でも<wbr>見られますし、<br>私が<wbr>消すことも<wbr>書き換えることもできません。</p>
 <p class="ce-g1 ce-rv">消せない<wbr>場所に<wbr>残った<wbr>数字。<br>これだけを<wbr>私は<wbr>使います。</p>
+
+<div class="ce-rs ce-rs-a ce-rv">
+<p class="ce-rs-t">私が携わってきた商品の、<wbr><span class="ce-ib">一部です。</span></p>
+<ul class="ce-rs-nums" role="list"><li><span>商品の販売企画</span><b>53<small>件</small></b></li><li><span>販売総額の合計</span><b>3.5<small>億円超</small></b></li><li><span>購入した人</span><b><small>のべ</small>3<small>万人超</small></b></li></ul>
+<div class="ce-rs-belt" aria-hidden="true"><div class="ce-rs-belt-in"><span class="ce-rs-pic" style="--x:1;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:0;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:0;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:1;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:3"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:3"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:1;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:1;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:0;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:0;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:1;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:3"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:2;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:3"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:1;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span><span class="ce-rs-pic" style="--x:3;--y:4"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="" width="1920" height="1350" loading="lazy" decoding="async"></span></div></div>
+<p class="ce-rs-note">※2026年12月13日時点。<wbr>各商品の<wbr>販売ページに<wbr>表示された<wbr>金額・人数の<wbr>合計です<wbr><span class="ce-ib">（利益ではありません）。</span></p>
+</div>
 <p class="ce-g2 ce-rv">そのうえで、<wbr>ひとつ<wbr>正直に<wbr>書いておきます。</p>
 <div class="ce-small-zone">
 <p class="ce-g1 ce-rv">この<wbr>数字は、<wbr>全員のものではありません。<br>まれに<wbr>外す<wbr>人もいます。<br>私だって、<wbr>少し<wbr>外すことがあります。</p>
@@ -3125,9 +3214,44 @@ html.ce-still .ce-lp:not(#ce) .ce-mk{background-size:100% 100%!important}
   <div class="ce-shots-foot" aria-hidden="true"><span>横にスワイプ</span><span class="ce-shots-dots"><i class="ce-on"></i><i></i><i></i><i></i><i></i><i></i></span></div>
 </div>
 </div>
+
+<div class="ce-rs ce-rs-c">
+<p class="ce-rec-kicker ce-ribbon ce-rv"><span class="ce-ib">講師の辻本が</span><span class="ce-ib">携わったプロジェクト</span></p>
+<p class="ce-rs-big ce-rv"><span class="ce-ib">1,000万円を超えた</span><wbr><span class="ce-ib">ものだけで、</span><wbr><span class="ce-ib"><b class="ce-gtl">13</b>件あります。</span></p>
+<ol class="ce-rs-cards" role="list">
+<li class="ce-rs-card ce-rs-top"><span class="ce-rs-pic" style="--x:0;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="アイスコーヒー急須の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">アイスコーヒー急須</p><p class="ce-rs-m"><b>21,429,534</b>円</p><p class="ce-rs-s">1,751人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:1;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="シーリングファンライトの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">シーリング<wbr>ファンライト</p><p class="ce-rs-m"><b>19,671,480</b>円</p><p class="ce-rs-s">790人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:2;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="AIキーボードの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">AIキーボード</p><p class="ce-rs-m"><b>16,239,960</b>円</p><p class="ce-rs-s">929人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:3;--y:0"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="純チタン保冷剤の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">純チタン保冷剤</p><p class="ce-rs-m"><b>16,010,840</b>円</p><p class="ce-rs-s">1,549人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:0;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="傘の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">傘</p><p class="ce-rs-m"><b>12,310,980</b>円</p><p class="ce-rs-s">1,242人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:1;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="ポケットバッグの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">ポケットバッグ</p><p class="ce-rs-m"><b>11,546,790</b>円</p><p class="ce-rs-s">967人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:2;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="千切りスライサーの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">千切りスライサー <wbr><span class="ce-rs-live">販売中</span></p><p class="ce-rs-m"><b>11,178,552</b>円</p><p class="ce-rs-s">2,002人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:3;--y:1"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="ショルダーバッグ 新色の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">ショルダーバッグ 新色 <wbr><span class="ce-rs-live">販売中</span></p><p class="ce-rs-m"><b>10,664,120</b>円</p><p class="ce-rs-s">644人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:0;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="チタン製カードケースの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">チタン製カードケース</p><p class="ce-rs-m"><b>10,589,020</b>円</p><p class="ce-rs-s">1,454人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:1;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="カフェオレ急須の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">カフェオレ急須 <wbr><span class="ce-rs-live">販売中</span></p><p class="ce-rs-m"><b>10,385,460</b>円</p><p class="ce-rs-s">839人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:2;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="4in1 チタンまな板の商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">4in1 チタンまな板</p><p class="ce-rs-m"><b>10,226,850</b>円</p><p class="ce-rs-s">720人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:3;--y:2"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="ミドルバッグの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">ミドルバッグ</p><p class="ce-rs-m"><b>10,190,150</b>円</p><p class="ce-rs-s">585人</p></div></li>
+<li class="ce-rs-card"><span class="ce-rs-pic" style="--x:0;--y:3"><img src="assets/results/results-products.jpg" data-asset="b1-results-products" alt="ショルダーバッグの商品画像" width="1920" height="1350" loading="lazy" decoding="async"></span><div class="ce-rs-b"><p class="ce-rs-n">ショルダーバッグ</p><p class="ce-rs-m"><b>10,063,260</b>円</p><p class="ce-rs-s">792人</p></div></li>
+</ol>
+<div class="ce-rs-two ce-rv">
+<div class="ce-rs-series"><p class="ce-rs-series-t">続けて出した例｜珈琲急須</p><ol><li><span class="ce-rs-l">1回目</span><span class="ce-rs-bar"><i style="width:18%"></i></span><span class="ce-rs-v">3,895,384円</span></li><li><span class="ce-rs-l">2回目</span><span class="ce-rs-bar"><i style="width:100%"></i></span><span class="ce-rs-v">21,429,534円</span></li><li><span class="ce-rs-l">3回目<small>（販売中）</small></span><span class="ce-rs-bar"><i style="width:48%"></i></span><span class="ce-rs-v">10,385,460円</span></li></ol></div>
+<div class="ce-rs-series"><p class="ce-rs-series-t">続けて出した例｜生松茸〈極〉</p><ol><li><span class="ce-rs-l">2024年</span><span class="ce-rs-bar"><i style="width:40%"></i></span><span class="ce-rs-v">3,763,700円</span></li><li><span class="ce-rs-l">2025年</span><span class="ce-rs-bar"><i style="width:85%"></i></span><span class="ce-rs-v">8,097,200円</span></li><li><span class="ce-rs-l">2026年</span><span class="ce-rs-bar"><i style="width:100%"></i></span><span class="ce-rs-v">9,514,600円</span></li></ol></div>
+</div>
+<details class="ce-rs-all ce-rv"><summary><span>全60件の金額を見る</span><small>小さかったものも、<wbr>外していません</small></summary>
+<div class="ce-rs-all-in">
+<div class="ce-rs-g"><p class="ce-rs-g-t">キッチン</p><ul role="list"><li><span>千切りスライサー <wbr><span class="ce-rs-live">販売中</span></span><span><b>11,178,552</b>円／2,002人</span></li><li><span>6in1 純チタンボード <wbr><span class="ce-rs-live">販売中</span></span><span><b>6,042,060</b>円／497人</span></li><li><span>4in1 チタンまな板</span><span><b>10,226,850</b>円／720人</span></li><li><span>純チタンまな板 NOMA Ti</span><span><b>2,776,200</b>円／266人</span></li><li><span>キッチン鋏</span><span><b>3,467,215</b>円／424人</span></li><li><span>羽釜</span><span><b>6,407,770</b>円／477人</span></li><li><span>レンジ対応 木製おひつ</span><span><b>8,146,100</b>円／450人</span></li><li><span>ミニ中華鍋 18cm</span><span><b>2,831,500</b>円／310人</span></li><li><span>中華鍋</span><span><b>4,892,160</b>円／373人</span></li><li><span>中華鍋 アンコール</span><span><b>1,109,600</b>円／73人</span></li><li><span>レンチン土鍋</span><span><b>2,707,850</b>円／229人</span></li><li><span>レンチン土鍋 <wbr><span class="ce-rs-site">CAMPFIRE</span></span><span><b>2,018,124</b>円／160人</span></li><li><span>レンチン土鍋 第2弾 <wbr><span class="ce-rs-site">CAMPFIRE</span></span><span><b>807,149</b>円／64人</span></li><li><span>純チタン フライパン</span><span><b>1,998,083</b>円／190人</span></li><li><span>純チタン ダッチオーブン</span><span><b>8,404,620</b>円／682人</span></li></ul></div>
+<div class="ce-rs-g"><p class="ce-rs-g-t">急須・箸</p><ul role="list"><li><span>珈琲急須</span><span><b>3,895,384</b>円／336人</span></li><li><span>珈琲急須 <wbr><span class="ce-rs-site">CAMPFIRE</span></span><span><b>690,570</b>円／60人</span></li><li><span>珈琲急須 <wbr><span class="ce-rs-site">Creema SPRINGS</span></span><span><b>2,616,620</b>円／220人</span></li><li><span>アイスコーヒー急須</span><span><b>21,429,534</b>円／1,751人</span></li><li><span>カフェオレ急須 <wbr><span class="ce-rs-live">販売中</span></span><span><b>10,385,460</b>円／839人</span></li><li><span>純チタン箸 無玄</span><span><b>7,532,416</b>円／583人</span></li><li><span>純チタン箸 無玄 アンコール</span><span><b>3,970,056</b>円／259人</span></li><li><span>64チタン箸 蒼律</span><span><b>9,563,160</b>円／868人</span></li><li><span>64チタン箸 月宙</span><span><b>4,735,680</b>円／380人</span></li></ul></div>
+<div class="ce-rs-g"><p class="ce-rs-g-t">バッグ・傘</p><ul role="list"><li><span>ポケットバッグ 撥水軽量</span><span><b>11,546,790</b>円／967人</span></li><li><span>ポケットバッグ アンコール</span><span><b>3,764,290</b>円／281人</span></li><li><span>ショルダーバッグ</span><span><b>10,063,260</b>円／792人</span></li><li><span>ショルダーバッグ 新色 <wbr><span class="ce-rs-live">販売中</span></span><span><b>10,664,120</b>円／644人</span></li><li><span>ミドルバッグ 11s・14s</span><span><b>10,190,150</b>円／585人</span></li><li><span>ミドルバッグ 10s</span><span><b>6,479,970</b>円／424人</span></li><li><span>傘</span><span><b>12,310,980</b>円／1,242人</span></li><li><span>折りたたみ傘 アンコール</span><span><b>910,470</b>円／93人</span></li><li><span>全自動圧縮バッグ</span><span><b>6,426,200</b>円／433人</span></li><li><span>圧縮バックパック</span><span><b>7,368,190</b>円／388人</span></li><li><span>圧縮バックパック アンコール</span><span><b>2,779,560</b>円／145人</span></li><li><span>保冷バッグ CoolBag＋</span><span><b>2,110,762</b>円／276人</span></li><li><span>保冷バッグ CoolBag GRAND</span><span><b>4,493,404</b>円／593人</span></li><li><span>保冷バッグ Calmo Chill</span><span><b>3,088,540</b>円／442人</span></li></ul></div>
+<div class="ce-rs-g"><p class="ce-rs-g-t">カードケース・日用品</p><ul role="list"><li><span>チタン製カードケース</span><span><b>10,589,020</b>円／1,454人</span></li><li><span>チタン製カードケース アンコール</span><span><b>2,417,230</b>円／340人</span></li><li><span>カードケース Miryu</span><span><b>7,894,392</b>円／1,358人</span></li><li><span>本革カードケース KOTOBUKI</span><span><b>2,059,580</b>円／301人</span></li><li><span>本革カードケース rokora</span><span><b>2,146,082</b>円／400人</span></li><li><span>防災ポーチ</span><span><b>7,088,301</b>円／807人</span></li><li><span>ランバーサポート</span><span><b>3,242,451</b>円／301人</span></li><li><span>電動ステッパー</span><span><b>3,987,648</b>円／214人</span></li><li><span>車載デスク</span><span><b>2,315,412</b>円／268人</span></li></ul></div>
+<div class="ce-rs-g"><p class="ce-rs-g-t">家電・アウトドア</p><ul role="list"><li><span>シーリングファンライト</span><span><b>19,671,480</b>円／790人</span></li><li><span>AIキーボード</span><span><b>16,239,960</b>円／929人</span></li><li><span>純チタン保冷剤</span><span><b>16,010,840</b>円／1,549人</span></li><li><span>純チタン保冷剤 アンコール</span><span><b>1,533,110</b>円／120人</span></li><li><span>純チタン ペグ</span><span><b>2,720,600</b>円／219人</span></li><li><span>チタンコンロ</span><span><b>3,755,915</b>円／401人</span></li><li><span>チタンコンロ <wbr><span class="ce-rs-site">CAMPFIRE</span></span><span><b>465,483</b>円／51人</span></li><li><span>チタンコンロ <wbr><span class="ce-rs-site">Creema SPRINGS</span></span><span><b>547,181</b>円／56人</span></li><li><span>チタンコンロ <wbr><span class="ce-rs-site">CAMPFIRE</span></span><span><b>25,779</b>円／3人</span></li></ul></div>
+<div class="ce-rs-g"><p class="ce-rs-g-t">食品（産地直送）</p><ul role="list"><li><span>生松茸〈極〉2024年</span><span><b>3,763,700</b>円／303人</span></li><li><span>生松茸〈極〉2025年</span><span><b>8,097,200</b>円／524人</span></li><li><span>生松茸〈極〉2025年 アンコール</span><span><b>6,776,700</b>円／339人</span></li><li><span>生松茸〈極〉2026年</span><span><b>9,514,600</b>円／587人</span></li></ul></div>
+</div></details>
+
+</div>
 <div class="ce-rec-note ce-rv">
 <p>このページに<wbr>掲載している<wbr>口腔<wbr>ケア<wbr><span class="ce-nw">用品・</span><wbr>腕時計の<wbr>プロジェクトは、<wbr>講師の田村りょうが<wbr>代表を<wbr>務める<wbr>株式会社<wbr>Mateliaが<wbr>実行者です。</p>
 <p>応援購入総額は、<wbr><span class="ce-nw">手数料・</span><wbr>原価などを<wbr>差し引く<wbr>前の<wbr>売上額で、<wbr>利益額ではありません。<wbr>画面内の<wbr>「Success!」は、<wbr>目標金額に<wbr>達したことを<wbr>示す<wbr>表示です。</p>
+<p>「辻本が<wbr>携わった<wbr>プロジェクト」の<wbr>実行者は、<wbr>それぞれの<wbr>事業者です。<wbr>金額・人数は<wbr>2026年12月13日時点の<wbr>表示で、<wbr>同じ成果を<wbr>保証する<wbr>ものではありません。<wbr>CAMPFIREは<wbr>支援総額と<wbr>支援者数、<wbr>Creema SPRINGSは<wbr>集まった金額と<wbr>購入者数です。</p>
 <p>数字の<wbr>出典: 各<wbr>プロジェクトページの<wbr>表示<wbr>（スクリーンショット<wbr>取得時点）</p>
 </div>
 </div>
